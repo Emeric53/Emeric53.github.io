@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ffaf 是一本给家人和朋友的 iPhone 回忆日历。把照片放回那一天，也记下那天和谁在一起。">
+  <meta name="theme-color" content="#F7F5F2">
+  <title>ffaf — 记住一起度过的日子</title>
+  <link rel="icon" type="image/png" href="./assets/app-icon.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要内容</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <span class="brand"><img src="./assets/app-icon.png" alt="" width="44" height="44">ffaf</span>
+    </div>
+  </header>
+  <main id="main" class="wrap" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow" lang="en">Family and Friends Forever</p>
+        <h1 id="hero-title">记住一起<br><span>度过的日子</span></h1>
+        <p class="hero-intro">ffaf 是一本给家人和朋友的 iPhone 回忆日历。把照片放回那一天，也记下那天和谁在一起。</p>
+      </div>
+      <figure class="showcase">
+        <div class="screen-stage">
+          <img class="screen screen-calendar" src="./assets/calendar.webp" width="680" height="1212" alt="十一月的照片日历，下方列出即将到来的生日和纪念日">
+          <img class="screen screen-people" src="./assets/people.webp" width="640" height="1128" alt="人物页面，按伴侣、家人和朋友分组，并显示农历生日">
+        </div>
+        <figcaption>App 界面截图 · 演示数据</figcaption>
+      </figure>
+    </section>
+    <section class="features" aria-labelledby="features-title">
+      <h2 class="visually-hidden" id="features-title">主要功能</h2>
+      <ul>
+        <li>
+          <p class="feature-label">年 / 月 / 日</p>
+          <h3>照片日历</h3>
+          <p>在年、月、日视图间切换，从日历上的照片找回那天的故事。</p>
+        </li>
+        <li>
+          <p class="feature-label">家人和朋友</p>
+          <h3>人物与重要日子</h3>
+          <p>按人翻看一起的回忆，在日历里查看公历或农历生日和纪念日。</p>
+        </li>
+        <li>
+          <p class="feature-label">重翻旧照片</p>
+          <h3>回忆漩涡</h3>
+          <p>滑动卡片，随机重温所有回忆，或者只看和某个人一起的日子。</p>
+        </li>
+      </ul>
+    </section>
+    <p class="release-note">ffaf 尚未在 App Store 或 TestFlight 发布。<a href="./support/">查看安装说明</a></p>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <small>© 2026 Menglei Liang</small>
+      <nav aria-label="页脚">
+        <a href="./support/">支持</a>
+        <a href="./privacy/">隐私</a>
+        <a class="made-with-airbuild" href="https://air.build/?utm_source=made-with-airbuild&amp;utm_medium=website"><svg aria-hidden="true" width="0.9em" height="0.9em" viewBox="0 0 256 256" fill="currentColor" style="vertical-align: -0.1em; margin-inline-end: 0.35em"><path d="M89.5996 0C103.041 0 109.762 0.000398636 114.896 2.61621C119.411 4.91717 123.083 8.5886 125.384 13.1045C128 18.2384 128 24.9592 128 38.4004V55.7365C128 55.882 128.118 56 128.263 56C128.396 56 128.508 55.9001 128.525 55.7683C132.565 24.3101 159.443 0 192 0C227.346 0 256 28.6538 256 64C256 96.4664 231.825 123.285 200.494 127.439C200.213 127.477 200 127.716 200 128C200 128.283 200.213 128.522 200.494 128.56C231.825 132.714 256 159.534 256 192C256 227.346 227.346 256 192 256C159.533 256 132.714 231.825 128.56 200.494C128.522 200.213 128.283 200 128 200C127.717 200 127.478 200.213 127.44 200.494C123.286 231.825 96.4666 256 64 256C28.6538 256 0 227.346 0 192C0 159.443 24.3101 132.565 55.7683 128.525C55.9001 128.508 56 128.396 56 128.263C56 128.118 55.882 128 55.7365 128H38.4004C24.9592 128 18.2384 128 13.1045 125.384C8.5886 123.083 4.91717 119.411 2.61621 114.896C0.000398636 109.762 0 103.041 0 89.5996V38.4004C0 24.9592 0.000398636 18.2384 2.61621 13.1045C4.91717 8.5886 8.5886 4.91717 13.1045 2.61621C18.2384 0.000398636 24.9592 0 38.4004 0H89.5996ZM112 80C100.799 80 95.1982 79.9998 90.9199 82.1797C87.1568 84.0971 84.0971 87.1568 82.1797 90.9199C79.9998 95.1982 80 100.799 80 112V144C80 155.201 79.9998 160.802 82.1797 165.08C84.0971 168.843 87.1568 171.903 90.9199 173.82C95.1982 176 100.799 176 112 176H144C155.201 176 160.802 176 165.08 173.82C168.843 171.903 171.903 168.843 173.82 165.08C176 160.802 176 155.201 176 144V112C176 100.799 176 95.1982 173.82 90.9199C171.903 87.1568 168.843 84.0971 165.08 82.1797C160.802 79.9998 155.201 80 144 80H112Z"/></svg>使用 AirBuild 制作</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

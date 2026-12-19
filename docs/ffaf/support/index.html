@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="那天有你的联系邮箱、预计回复时间、iOS 版本要求和 Xcode 安装说明。">
+  <meta name="description" content="那天有你（FFAF）的 TestFlight 公开测试安装指南、联系邮箱及 iCloud 同步、主屏幕小组件和足迹地图常见问题。">
   <meta name="theme-color" content="#F7F5F2">
   <title>使用支持 — 那天有你（FFAF）</title>
   <link rel="icon" type="image/png" href="../assets/app-icon.png">
@@ -14,33 +14,61 @@
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="../" aria-label="那天有你首页"><img src="../assets/app-icon.png" alt="" width="44" height="44">那天有你</a>
+      <p class="platforms-line">iPhone · iPad · Apple Watch · 苹果芯片 Mac</p>
     </div>
   </header>
   <main id="main" class="wrap document" tabindex="-1">
     <header class="document-heading">
-      <p class="eyebrow">那天有你</p>
+      <p class="eyebrow">那天有你 · FFAF</p>
       <h1>使用支持</h1>
-      <p class="lede">「那天有你」是一本用照片记下和家人、朋友一起度过的日子的 iPhone 回忆日历。</p>
+      <p class="lede">「那天有你」是给家人和朋友的私人回忆画册，支持 iPhone、iPad、Apple Watch 以及在苹果芯片 Mac 上运行。</p>
     </header>
-    <section class="contact" aria-labelledby="contact-title">
-      <h2 id="contact-title">联系开发者</h2>
-      <p>有问题或建议？请发邮件给 Menglei Liang，预计在 12 小时内回复。</p>
-      <a href="mailto:todayislml@gmail.com">todayislml@gmail.com</a>
+
+    <section class="support-card" aria-labelledby="install-title">
+      <h2 id="install-title">通过 TestFlight 公开测试安装</h2>
+      <p>目前尚未在 App Store 正式上架，可通过 Apple 官方 TestFlight 公开测试链接直接加入体验。</p>
+      <ol class="support-steps">
+        <li>在 iPhone、iPad 或苹果芯片 Mac 上先安装 Apple 官方 TestFlight 应用。</li>
+        <li>点击下方公测链接并接受测试邀请。</li>
+        <li>在 TestFlight 中安装「那天有你」；如果已配对 Apple Watch，手表端会自动出现在 Watch 应用中。</li>
+      </ol>
+      <div class="hero-actions">
+        <a class="cta-primary" href="https://testflight.apple.com/join/SnSJDVPZ" target="_blank" rel="noopener noreferrer">加入 TestFlight 公测<span aria-hidden="true">↗</span></a>
+      </div>
+      <p class="beta-meta">系统要求：iOS 26 / iPadOS 26 / watchOS 26 及以上，支持在 Apple Silicon Mac 上运行。</p>
     </section>
+
+    <section class="support-card support-card-paper" aria-labelledby="contact-title">
+      <h2 id="contact-title">联系开发者与反馈</h2>
+      <p>遇到问题或有改进建议，可以在 App 的「亲友」页面右上角打开「设置」→「发送反馈」，也可以直接发邮件给 Menglei Liang，预计在 12 小时内回复。</p>
+      <a class="contact-mail" href="mailto:todayislml@gmail.com">todayislml@gmail.com</a>
+    </section>
+
     <section class="faq" aria-labelledby="faq-title">
       <h2 id="faq-title">常见问题</h2>
       <section>
-        <h3>现在可以在哪里安装？</h3>
-        <p>那天有你需要 iOS 26 或更高版本，尚未在 App Store 上架。TestFlight 仅限受邀的内部测试员：接受邀请后，用同一个 Apple 账户在 iPhone 上打开 TestFlight 安装。此网站不提供公开安装链接。</p>
+        <h3>iCloud 同步怎么工作？关闭后会丢数据吗？</h3>
+        <p>「那天有你」不需要注册账号。回忆、亲友、照片和实况照片默认只通过你的个人 Apple iCloud 私有空间在你的设备间同步，不经过第三方服务器。</p>
+        <p>你可以随时在「设置 → iCloud 同步」中关闭同步，关闭后本机已保存的数据会完整保留。你也可以随时在「设置 → 备份与迁移」中导出或导入本地备份文件。</p>
       </section>
       <section>
-        <h3>已有源码访问权限，如何安装到 iPhone？</h3>
-        <p>仅限已有源码访问权限的用户：从 <a href="https://github.com/Emeric53/ffaf">私有 GitHub 仓库</a> 获取源码。用 Xcode 打开 <code>ffaf.xcodeproj</code>，在 <span lang="en">Signing &amp; Capabilities</span> 选择你的 <span lang="en">Team</span>，将已连接的 iPhone 设为运行目标，然后点 <span lang="en">Run</span>。</p>
+        <h3>怎么开启主屏幕「一张回忆」小组件？为什么默认是关的？</h3>
+        <p>为保护桌面隐私，主屏幕小组件默认关闭，不会在未开启前直接把照片放到桌面上。前往「设置 → 主屏幕小组件」，开启「在主屏幕显示照片」后，再长按主屏幕添加小号或中号「一张回忆」小组件即可。</p>
+        <p>小组件全程不显示亲友姓名、头像或人数；如果某条回忆不想出现在桌面，可以在编辑回忆页或日视图回忆卡的长按菜单中开启「不在小组件中显示」。</p>
       </section>
       <section>
-        <h3>怎样报告问题？</h3>
-        <p>在 App 的「人」页面打开「设置」，点「发送反馈」；也可以发邮件。说明问题、复现步骤及 iOS 和 App 版本即可，不必附上私人照片。</p>
+        <h3>足迹地图怎么记录地点？老回忆没有地点怎么办？</h3>
+        <p>新导入的照片会在本机自动读取原图自带的拍摄位置，并自动落到「足迹」地图上，整个过程不请求手机的实时定位权限。</p>
+        <p>升级前已经存好的老回忆，可以在「足迹」页面点「补地点」，或者在单条回忆编辑页中搜索地点、挑选你之前用过的地方，也可以直接在地图上拖动微调落点。</p>
       </section>
+      <section>
+        <h3>报告问题时需要提供什么？</h3>
+        <p>打开「亲友」页面右上角「设置」→「发送反馈」，或发邮件至 <a href="mailto:todayislml@gmail.com">todayislml@gmail.com</a>。简单说明遇到的现象、操作步骤以及你的系统和 App 版本即可，不必附上私人照片。</p>
+      </section>
+      <details class="source-details">
+        <summary>已有源码访问权限，如何从 Xcode 安装？</summary>
+        <p>仅限已有源码访问权限的协作者：从 <a href="https://github.com/Emeric53/ffaf">私有 GitHub 仓库</a> 获取源码。用 Xcode 打开 <code>ffaf.xcodeproj</code>，在 <span lang="en">Signing &amp; Capabilities</span> 中选择你的 <span lang="en">Team</span>，将已连接的设备设为运行目标后点击 <span lang="en">Run</span>。</p>
+      </details>
     </section>
   </main>
   <footer class="site-footer">

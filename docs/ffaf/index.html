@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="「那天有你」是一本给家人和朋友的 iPhone 回忆日历。从相册选几张照片，按拍摄日期整理成回忆，也记下那天和谁在一起。">
+  <meta name="description" content="「那天有你（FFAF）」是给家人和朋友的私人回忆画册，支持 iPhone、iPad、Apple Watch 与苹果芯片 Mac。按照片日历、足迹地图和回忆刊整理时光，通过个人私有 iCloud 同步，现已开放 TestFlight 公测。">
   <meta name="theme-color" content="#F7F5F2">
   <title>那天有你（FFAF） — 记住一起度过的日子</title>
   <link rel="icon" type="image/png" href="./assets/app-icon.png">
@@ -14,6 +14,7 @@
   <header class="site-header">
     <div class="wrap header-inner">
       <span class="brand"><img src="./assets/app-icon.png" alt="" width="44" height="44">那天有你</span>
+      <p class="platforms-line">iPhone · iPad · Apple Watch · 苹果芯片 Mac</p>
     </div>
   </header>
   <main id="main" class="wrap" tabindex="-1">
@@ -21,42 +22,93 @@
       <div class="hero-copy">
         <p class="eyebrow" lang="en">FFAF · Family and Friends Forever</p>
         <h1 id="hero-title">记住一起<br><span>度过的日子</span></h1>
-        <p class="hero-intro">「那天有你」是一本给家人和朋友的 iPhone 回忆日历。从相册选几张照片，按拍摄日期整理成回忆，也记下那天和谁在一起。</p>
+        <p class="hero-intro">「那天有你」是给家人和朋友的私人回忆画册。把照片按日子、人物和足迹收好，在 iPhone、iPad、Apple Watch 与苹果芯片 Mac 上安静重温。</p>
+        <div class="hero-actions">
+          <a class="cta-primary" href="https://testflight.apple.com/join/SnSJDVPZ" target="_blank" rel="noopener noreferrer">加入 TestFlight 公测<span aria-hidden="true">↗</span></a>
+          <a class="cta-secondary" href="./support/">查看安装说明</a>
+        </div>
+        <p class="beta-meta">需要 iOS 26 / iPadOS 26 / watchOS 26 及以上（支持 Apple Silicon Mac 运行），需先安装 Apple 官方 TestFlight 应用。尚未在 App Store 正式上架。</p>
       </div>
       <figure class="showcase">
         <div class="screen-stage">
-          <img class="screen screen-calendar" src="./assets/calendar.webp" width="680" height="1212" alt="十一月的照片日历，下方列出即将到来的生日和纪念日">
-          <img class="screen screen-people" src="./assets/swirl.webp" width="640" height="1128" alt="回忆漩涡里正在翻看一条回忆的第二张照片，下方是上一条和下一条回忆按钮">
+          <img class="screen screen-calendar" src="./assets/calendar.webp" width="680" height="1478" alt="iPhone 照片月历视图，展示十二月相册格子、那年今天回忆卡片以及底部回忆、足迹和亲友三个标签页">
+          <img class="screen screen-places" src="./assets/places.webp" width="640" height="1391" alt="照片足迹地图页面，上方可按亲友筛选，地图上展示相纸照片图钉，下方显示外滩周末一起包饺子回忆卡片">
         </div>
         <figcaption>App 界面截图 · 演示数据</figcaption>
       </figure>
     </section>
+
     <section class="features" aria-labelledby="features-title">
       <h2 class="visually-hidden" id="features-title">主要功能</h2>
       <ul>
         <li>
           <p class="feature-label">年 / 月 / 日</p>
-          <h3>照片日历</h3>
-          <p>在年、月、日视图间切换，从日历上的照片找回那天的故事。</p>
-        </li>
-        <li>
-          <p class="feature-label">从相册</p>
-          <h3>批量导入照片</h3>
-          <p>选好照片，按拍摄日期分成几条回忆。标题可以先空着，参与的人默认带上自己。</p>
+          <h3>照片日历与批量导入</h3>
+          <p>在年、月、日三种尺度间切换。从系统相册一次选图，自动按拍摄日期与拍摄地点整理成回忆，支持实况照片。</p>
         </li>
         <li>
           <p class="feature-label">家人和朋友</p>
-          <h3>人物与重要日子</h3>
-          <p>按人翻看一起的回忆，在日历里查看公历或农历生日和纪念日。</p>
+          <h3>亲友、生日与提醒</h3>
+          <p>公历和农历生日、纪念日一目了然，可设本地提醒；温和标出「好久没见」，不发打扰通知，也不扫描整本通讯录。</p>
         </li>
         <li>
-          <p class="feature-label">重翻旧照片</p>
-          <h3>回忆漩涡</h3>
-          <p>一条回忆里的每张照片都能翻看，再切到下一条。可以随机重温，也可以只看和某个人一起的日子。</p>
+          <p class="feature-label">重温时光</p>
+          <h3>回忆刊、那年今天与漩涡</h3>
+          <p>按季度与年度自动排版杂志感「回忆刊」，往年同日安静浮出「那年今天」，也能在「回忆漩涡」里手势重温旧照片。</p>
+        </li>
+        <li>
+          <p class="feature-label">地点与分享</p>
+          <h3>照片足迹地图与纪念卡片</h3>
+          <p>照片自动落图钉，按亲友筛选一起去过的地方；单条回忆或双人合集一键生成相纸、明信片或胶片纪念卡片送给朋友。</p>
+        </li>
+        <li>
+          <p class="feature-label">多端随行</p>
+          <h3>全平台与主屏幕小组件</h3>
+          <p>适配 iPhone、iPad、苹果芯片 Mac 及 Apple Watch 轻巧回看与语音快记；主屏幕新增小号和中号「一张回忆」小组件，默认关闭保护隐私，零人名露出。</p>
+        </li>
+        <li>
+          <p class="feature-label">私有同步</p>
+          <h3>零账号、私有 iCloud 同步</h3>
+          <p>不用注册账号，回忆、照片和亲友默认只通过你的个人 Apple iCloud 私有空间在设备间同步，不经过第三方服务器；随时可关闭并保留本机数据，也支持本地备份。</p>
         </li>
       </ul>
     </section>
-    <p class="release-note">尚未在 App Store 上架。TestFlight 仅限受邀测试。<a href="./support/">查看安装说明</a></p>
+
+    <section class="gallery" aria-labelledby="gallery-title">
+      <div class="gallery-head">
+        <h2 id="gallery-title">多端与桌面一瞥</h2>
+        <p class="gallery-note">App 界面截图 · 演示数据</p>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-card gallery-card-wide">
+          <div class="gallery-media gallery-media-ipad">
+            <img src="./assets/recap-ipad.webp" width="1200" height="900" loading="lazy" alt="iPad 横屏双页展开的 2026 年度回忆刊，左侧是年度封面和公园野餐照片，右侧是这段时光统计与十二个月份节奏柱状图">
+          </div>
+          <figcaption>
+            <strong>iPad · 回忆刊双页展开</strong>
+            横屏像摊开一本纸质画册，按季度与年度自动梳理回忆和月份节奏。
+          </figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <div class="gallery-media gallery-media-widget">
+            <img src="./assets/widget.webp" width="640" height="969" loading="lazy" alt="iPhone 主屏幕上的中号和小号一张回忆小组件，展示一起去海边看晚霞照片、日期和镰仓海岸地点，全程不显示亲友姓名">
+          </div>
+          <figcaption>
+            <strong>主屏幕 · 一张回忆小组件</strong>
+            小号与中号画册排布，适配浅深色、着色与透明玻璃，默认关闭且不露人名。
+          </figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <div class="gallery-media gallery-media-watch">
+            <img src="./assets/watch.webp" width="416" height="496" loading="lazy" alt="Apple Watch 亲友页面，显示快到了分区里的妈妈 61 岁农历生日与小雨相识纪念日倒计时">
+          </div>
+          <figcaption>
+            <strong>Apple Watch · 抬腕回看与快记</strong>
+            查看那年今天、即将到来的重要日子，也能抬腕语音记下今天。
+          </figcaption>
+        </figure>
+      </div>
+    </section>
   </main>
   <footer class="site-footer">
     <div class="wrap footer-inner">

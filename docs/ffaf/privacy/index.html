@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="了解「那天有你」如何处理本地回忆、反馈、诊断和匿名统计，以及如何请求删除。">
+  <meta name="description" content="了解「那天有你（FFAF）」如何处理设备上的回忆、个人私有 iCloud 同步、照片地点解析、主屏幕小组件、Apple Watch 同步以及反馈、诊断和匿名统计。">
   <meta name="theme-color" content="#F7F5F2">
   <title>隐私政策 — 那天有你（FFAF）</title>
   <link rel="icon" type="image/png" href="../assets/app-icon.png">
@@ -14,48 +14,72 @@
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="../" aria-label="那天有你首页"><img src="../assets/app-icon.png" alt="" width="44" height="44">那天有你</a>
+      <p class="platforms-line">iPhone · iPad · Apple Watch · 苹果芯片 Mac</p>
     </div>
   </header>
   <main id="main" class="wrap document" tabindex="-1">
     <header class="document-heading">
-      <p class="eyebrow">那天有你</p>
+      <p class="eyebrow">那天有你 · FFAF</p>
       <h1>隐私政策</h1>
-      <p class="effective">生效日期：<time datetime="2026-11-30">2026 年 11 月 30 日</time></p>
-      <p class="lede">回忆保存在设备上。主动发送的反馈、崩溃报告和使用统计与这些本地内容分开处理。</p>
+      <p class="effective">生效日期：<time datetime="2026-12-19">2026 年 12 月 19 日</time></p>
+      <p class="lede">回忆保存在你的设备与个人私有 iCloud 空间中，无需注册账号。主动发送的反馈、崩溃报告和匿名使用统计与这些私人内容分开处理。</p>
     </header>
+
     <section class="policy-section">
-      <h2>设备上的回忆、照片和人物</h2>
-      <p>那天有你不需要账号，也不提供云同步。回忆文字、日期、参与人物、照片，以及人物的分组、生日和纪念日等信息，保存在你的 iPhone 上，用于整理和浏览回忆。</p>
-      <p>App 只读取你用系统选择器选中的照片或联系人，不会扫描整套照片图库或通讯录。从相册导入时，App 在本机读取所选照片的拍摄日期，用来按天分组；拍摄日期不会上传。导入联系人时，App 在本地保存选中联系人的姓名、昵称、头像、生日等可用字段，以及用于避免重复导入的联系人标识；不上传这些资料。</p>
+      <h2>回忆存储与个人私有 iCloud 同步</h2>
+      <p>「那天有你」不需要注册应用账号，也不设开发者自建的内容服务器。回忆文字、日期、拍摄地点、参与亲友、照片、实况照片视频，以及亲友分组、头像、生日和纪念日保存在你的设备上，用于整理和浏览回忆。</p>
+      <p>应用默认开启「iCloud 同步」。当设备已登录你的 Apple 账户并允许使用 iCloud 时，上述内容仅通过你个人的 Apple iCloud 私有容器（非公开作用域）在你的设备间同步，开发者及任何第三方均无法访问。</p>
+      <p>你可以随时在「设置 → iCloud 同步」中关闭同步，关闭后本机已保存的数据会完整保留。你也可以随时在「设置 → 备份与迁移」中导出或导入本地备份文件，备份仅保存在你自己选择的位置。</p>
     </section>
+
+    <section class="policy-section">
+      <h2>照片、拍摄地点与联系人权限</h2>
+      <p>应用仅通过系统选择器读取你主动选中的照片和联系人，绝不请求或扫描完整照片图库或完整通讯录。</p>
+      <p>导入照片时，应用在本机读取所选照片的拍摄日期和照片自带的拍摄位置（EXIF GPS），用于按天分组和在「足迹」地图上标记；应用不请求设备的实时定位权限。当你主动在地点选择器中搜索地点、补全地名或将坐标转为地名时，应用通过 Apple 地图服务（MapKit）解析地名与坐标。</p>
+      <p>将纪念卡片或回忆刊封面保存到相册时，应用仅请求系统的「仅添加照片」权限，不会读取照片图库中的其他照片。导入联系人时，应用仅在本地保存选中联系人的姓名、昵称、头像、生日等可用字段，以及用于避免重复导入的联系人标识，不上传至开发者服务器。</p>
+    </section>
+
+    <section class="policy-section">
+      <h2>主屏幕小组件、Apple Watch 与本地提醒</h2>
+      <p>主屏幕小组件默认关闭。当你在「设置 → 主屏幕小组件」中主动开启「在主屏幕显示照片」后，应用仅在设备本机的应用共享容器内保存去除了拍摄位置等元数据的静态缩略图，以及回忆标题、日期、地点和照片张数；不会向小组件写入亲友姓名、头像或人数。你可以在单条回忆编辑页或长按菜单中开启「不在小组件中显示」将其排除；关闭小组件开关后，应用会清除共享容器内的缩略图。</p>
+      <p>与已配对的 Apple Watch 之间通过 Apple WatchConnectivity 在本地传输近期回忆与「那年今天」精简预览、封面缩略图、未来 60 天亲友重要日子、「好久没见」列表以及你在手表端录入的语音快记。</p>
+      <p>「生日与纪念日提醒」默认关闭；开启后完全通过系统本地通知在设备上调度，不使用远程推送服务器，提醒设置也仅保存在本机。</p>
+    </section>
+
     <section class="policy-section">
       <h2>主动发送的反馈</h2>
-      <p>只有点「发送」才会把你填写的文字和选作附件的照片（最多四张）发给 AirBuild 的 AirFeedback，以便排查问题和改进 App。反馈会附带 App 版本和构建号、设备型号、系统版本及语言和地区设置；未选作附件的照片不会随反馈上传。</p>
-      <p>如果你改用电子邮件联系，邮件地址、邮件内容及你附上的文件会用于回复和处理请求。</p>
+      <p>只有在「亲友 → 设置 → 发送反馈」中点「发送」时，才会把你填写的文字和主动选作附件的图片（最多四张）发给 AirBuild 的 AirFeedback，以便排查问题和改进应用。反馈会附带应用版本和构建号、设备型号、系统版本及语言和地区设置；未选作附件的照片不会随反馈上传。</p>
+      <p>如果你改用电子邮件联系，你的邮件地址、邮件内容及附上的文件会用于回复和处理请求。</p>
     </section>
+
     <section class="policy-section">
       <h2>崩溃诊断</h2>
-      <p>当 iOS 通过 MetricKit 交付崩溃记录时，App 会自动向 AirFeedback 发送诊断报告，以定位崩溃。报告包含随机报告编号和安装标识、崩溃时间、App 版本和构建号及套件标识符、设备型号、系统版本和构建号、处理器架构、语言和地区设置。</p>
+      <p>当 iOS 或 iPadOS 通过 MetricKit 交付崩溃记录时，应用会自动向 AirFeedback 发送匿名诊断报告，以定位崩溃。报告包含随机报告编号和安装标识、崩溃时间、应用版本和构建号及套件标识符、设备型号、系统版本和构建号、处理器架构、语言和地区设置。</p>
       <p>报告也包含可用的异常类型、代码、信号、异常名称和消息、终止原因，以及线程调用栈和二进制映像信息。报告不附带回忆内容、人物资料或照片。</p>
     </section>
+
     <section class="policy-section">
-      <h2>匿名使用统计</h2>
-      <p>App 使用 PostHog SDK（PostHog 协议）把使用事件发送给 AirBuild 的 AirTraffic。统计不关联账号，以匿名安装标识计数，记录打开 App 等生命周期事件、页面名称及功能使用事件，例如是否给回忆加了照片、导入了几位联系人。</p>
-      <p>统计不包含回忆文字、照片、姓名、联系方式或生日和纪念日等私人内容。App 不进行广告跟踪、跨 App 或网站跟踪，也不录制使用过程。</p>
+      <h2>匿名使用统计与第三方说明</h2>
+      <p>应用使用 PostHog SDK（PostHog 协议）把使用事件发送给 AirBuild 的 AirTraffic。统计不关联账号，以匿名安装标识计数，记录打开应用等生命周期事件、页面名称及基础功能使用情况（例如创建回忆时是否附带照片或地点、是否打开回忆刊或足迹地图、纪念卡片导出方式及导入联系人数量）。</p>
+      <p>统计不包含回忆文字、照片、姓名、联系方式、具体地点名或生日和纪念日等私人内容。应用不接入广告网络，不进行广告跟踪、跨应用或跨网站跟踪，也不录制使用过程。除上述 Apple 原生服务（iCloud、MapKit、WatchConnectivity）及 AirBuild 提供的 AirFeedback 与 AirTraffic 外，应用不向其他第三方共享数据。</p>
     </section>
+
     <section class="policy-section">
       <h2>保留与删除</h2>
-      <p>你可以在 App 内删除回忆和人物记录。通过 iOS 选择「删除 App」（不是「卸载 App」）会移除这台设备上的 App 数据；这不会删除照片图库或通讯录里的原件、已有的 iOS 备份，或已发送的资料。iOS 备份需在系统中另行管理。</p>
-      <p>反馈、崩溃报告和统计数据的保留时间取决于处理反馈、排查故障或了解功能使用情况的需要。你可以发邮件至 <a href="mailto:todayislml@gmail.com">todayislml@gmail.com</a> 请求删除已发送的数据。请说明资料类别和大致时间；不关联账号的记录可能无法据此定位。</p>
+      <p>你可以在应用内删除回忆和亲友记录。通过系统选择「删除 App」（不是「卸载 App」）会移除这台设备上的应用数据；这不会删除照片图库或通讯录里的原件、已有的系统备份，或已发送的反馈资料。如已开启 iCloud 同步，你可以在系统「设置 → Apple 账户 → iCloud」中管理或清除应用存储在你个人 iCloud 中的数据。</p>
+      <p>反馈、崩溃报告和匿名统计数据的保留时间取决于处理反馈、排查故障或了解功能使用情况的需要。你可以发邮件至 <a href="mailto:todayislml@gmail.com">todayislml@gmail.com</a> 请求删除已发送的数据。请说明资料类别和大致时间；不关联账号的记录可能无法据此定位。</p>
     </section>
+
     <section class="policy-section">
-      <h2>停止提供数据</h2>
-      <p>你可以不选择照片或联系人，也可以不发送反馈。当前版本没有应用内开关可关闭使用统计。删除 App 会停止这次安装后续的使用统计和崩溃报告发送，但不会撤回已经发送的数据。</p>
+      <h2>撤回授权与停止提供数据</h2>
+      <p>你可以随时不选择照片或联系人、不发送反馈，也可以在应用设置中关闭 iCloud 同步、关闭主屏幕小组件或关闭本地提醒。当前版本没有应用内开关可关闭匿名使用统计。删除应用会停止这次安装后续的使用统计和崩溃报告发送，但不会撤回此前已发送的数据。</p>
     </section>
+
     <section class="policy-section">
       <h2>访问这个网站</h2>
-      <p>本站由 GitHub Pages 托管，不加载网页统计脚本。根据 <a href="https://docs.github.com/zh/pages/getting-started-with-github-pages/about-github-pages#data-collection">GitHub Pages 官方说明</a>，无论是否登录 GitHub，访客的 IP 地址都会由 GitHub 记录并存储，用于安全目的。</p>
+      <p>本站由 GitHub Pages 托管，不加载广告或网页统计脚本。根据 <a href="https://docs.github.com/zh/pages/getting-started-with-github-pages/about-github-pages#data-collection">GitHub Pages 官方说明</a>，无论是否登录 GitHub，访客的 IP 地址都会由 GitHub 记录并存储，用于安全目的。</p>
     </section>
+
     <section class="policy-section">
       <h2>隐私联系</h2>
       <p>如有隐私问题或删除请求，请联系 Menglei Liang：<a href="mailto:todayislml@gmail.com">todayislml@gmail.com</a>。预计在 12 小时内回复。</p>

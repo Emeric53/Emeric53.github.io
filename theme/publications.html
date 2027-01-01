@@ -30,12 +30,6 @@
   </div>
 </section>
 {% endfor %}
-
-{% set scholar_links = config.extra.links | selectattr("label", "equalto", "Google Scholar") | list %}
-{% set orcid_links = config.extra.links | selectattr("label", "equalto", "ORCID") | list %}
-{% if scholar_links or orcid_links %}
-<p class="prose-note">Publication records are also indexed on {% if scholar_links %}<a href="{{ scholar_links[0].url | e }}">Google Scholar</a>{% endif %}{% if scholar_links and orcid_links %} and {% endif %}{% if orcid_links %}<a href="{{ orcid_links[0].url | e }}">ORCID</a>{% endif %}.</p>
-{% endif %}
 {% endblock %}
 
 {% block scripts %}

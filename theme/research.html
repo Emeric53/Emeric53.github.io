@@ -1,0 +1,8 @@
+{% extends "main.html" %}
+{% block content %}
+<h1 class="page-title">{{ page.title | e }}</h1>
+<div class="prose prose--rail">
+  {{ page.content }}
+</div>
+<p class="prose-note">Published articles and BibTeX entries are collected under <a href="{{ 'publications/' | url }}">Publications</a>.</p>
+{% endblock %}

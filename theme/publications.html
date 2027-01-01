@@ -1,0 +1,43 @@
+{% extends "main.html" %}
+{% block content %}
+<h1 class="page-title">Publications</h1>
+
+{% for year, papers in config.extra.publications | groupby("year") | reverse %}
+<section class="pub-year-group" aria-labelledby="year-{{ year }}">
+  <h2 class="pub-year" id="year-{{ year }}">{{ year }}</h2>
+  <div class="pub-list">
+    {% for p in papers %}
+    <article class="ref">
+      <h3 class="ref-title"><a href="https://doi.org/{{ p.doi | e }}">{{ p.title | e }}</a></h3>
+      <p class="ref-authors">{% for a in p.authors %}{% if a == config.site_author %}<strong>{{ a | e }}</strong>{% else %}{{ a | e }}{% endif %}{% if not loop.last %}, {% endif %}{% endfor %}.</p>
+      <p class="ref-venue"><em>{{ p.venue | e }}</em>, {{ p.detail | e }}, {{ p.year }}.{% if p.status and p.status != "published" %} <span class="publication-status">{{ p.status | e }}</span>{% endif %}</p>
+      <div class="ref-meta">
+        <a href="https://doi.org/{{ p.doi | e }}">DOI: {{ p.doi | e }}</a>
+        {% if p.links %}<span class="publication-links">{% for link in p.links %}<a href="{{ link.url | e }}">{{ link.label | e }}</a>{% endfor %}</span>{% endif %}
+      </div>
+      <details class="cite-drawer">
+        <summary>BibTeX</summary>
+        <div class="cite-box">
+          <pre tabindex="0">{{ p.bibtex | trim | e }}</pre>
+          <div class="cite-bar">
+            <button type="button" data-copy>Copy BibTeX</button>
+            <span class="copy-status" role="status" aria-live="polite"></span>
+          </div>
+        </div>
+      </details>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endfor %}
+
+{% set scholar_links = config.extra.links | selectattr("label", "equalto", "Google Scholar") | list %}
+{% set orcid_links = config.extra.links | selectattr("label", "equalto", "ORCID") | list %}
+{% if scholar_links or orcid_links %}
+<p class="prose-note">Publication records are also indexed on {% if scholar_links %}<a href="{{ scholar_links[0].url | e }}">Google Scholar</a>{% endif %}{% if scholar_links and orcid_links %} and {% endif %}{% if orcid_links %}<a href="{{ orcid_links[0].url | e }}">ORCID</a>{% endif %}.</p>
+{% endif %}
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ 'js/citations.js' | url }}" defer></script>
+{% endblock %}

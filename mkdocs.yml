@@ -15,11 +15,9 @@ exclude_docs: |
 
 nav:
   - Home: index.md
-
-not_in_nav: |
-  research.md
-  publications.md
-  about/index.md
+  - Research: research.md
+  - Publications: publications.md
+  - About: about/index.md
 
 plugins:
   - minify:

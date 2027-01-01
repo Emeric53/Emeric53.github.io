@@ -1,16 +1,9 @@
-<!doctype html>
-<html lang="en">
-<head>
-{% include "head.html" %}
-<title>Not found · {{ config.site_name }}</title>
-</head>
-<body>
-<div class="page">
-  <div class="spine"><h1>Menglei Liang</h1></div>
-  <main class="body">
-    <p class="statement">This page does not exist.</p>
-    <p class="aff"><a href="/">Return home</a></p>
-  </main>
+{% extends "main.html" %}
+{% block title %}Not found · {{ config.site_name | e }}{% endblock %}
+{% block content %}
+<h1 class="page-title">Page not found</h1>
+<div class="prose">
+  <p>The page you requested does not exist or may have moved.</p>
+  <p><a href="{{ base_url }}">Return to the homepage <span aria-hidden="true">→</span></a></p>
 </div>
-</body>
-</html>
+{% endblock %}

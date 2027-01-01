@@ -21,4 +21,4 @@ An empty `links: []` displays no resource row. Add only verified, public resourc
 
 ## Research content
 
-The homepage is `theme/home.html`; styles are in `docs/css/site.css`. The MLMF showcase reuses the controlled-release comparison preserved in `docs/academic/`, with a citation and descriptive caption. Keep original research assets and their provenance when adding projects. The legacy `/research/`, `/publications/` and `/about/` addresses redirect to homepage sections; preserve those anchors when expanding the site.
+Pages share `theme/main.html` and use navigation from `mkdocs.yml`. Page templates are in `theme/` and shared styles are in `docs/css/site.css`. Keep original research assets and their provenance when adding projects. Research, Publications and About have their own URLs. The original homepage section links (`/#research`, `/#publications`, and `/#about`) still lead to the corresponding homepage entries.

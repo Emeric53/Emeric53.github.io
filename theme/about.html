@@ -1,0 +1,7 @@
+{% extends "main.html" %}
+{% block content %}
+<h1 class="page-title">{{ page.title | e }}</h1>
+<div class="prose prose--rail">
+  {{ page.content }}
+</div>
+{% endblock %}

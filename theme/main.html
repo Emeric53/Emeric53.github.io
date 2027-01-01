@@ -1,1 +1,93 @@
-{% include "home.html" %}
+<!doctype html>
+<html lang="en">
+<head>
+{% include "head.html" %}
+<title>{% block title %}{% if page and not page.is_homepage %}{{ page.title | e }} · {% endif %}{{ config.site_name | e }}{% endblock %}</title>
+{% set page_description = page.meta.description if page and page.meta and page.meta.description else config.site_description %}
+<meta name="description" content="{{ page_description | e }}">
+{% if page and page.canonical_url %}
+<link rel="canonical" href="{{ page.canonical_url | e }}">
+{% endif %}
+{% if page %}
+<meta property="og:type" content="{% if page.is_homepage %}profile{% else %}website{% endif %}">
+<meta property="og:title" content="{% if not page.is_homepage %}{{ page.title | e }} · {% endif %}{{ config.site_name | e }}">
+<meta property="og:description" content="{{ page_description | e }}">
+{% if page.canonical_url %}
+<meta property="og:url" content="{{ page.canonical_url | e }}">
+{% endif %}
+<meta property="og:image" content="{{ config.site_url | e }}assets/images/academic-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Menglei Liang — Atmospheric Science, satellite remote sensing and scientific machine learning">
+<meta name="twitter:card" content="summary_large_image">
+{% else %}
+<meta name="robots" content="noindex">
+{% endif %}
+{% if page and page.is_homepage %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Menglei Liang",
+  "jobTitle": "PhD Student in Atmospheric Science",
+  "description": "PhD student in Atmospheric Science at the University at Albany, SUNY, studying atmospheric trace gases and greenhouse-gas emissions through satellite remote sensing and scientific machine learning.",
+  "email": "mailto:mliang3@albany.edu",
+  "url": "https://emeric53.github.io/",
+  "affiliation": [
+    {
+      "@type": "EducationalOrganization",
+      "name": "University at Albany, SUNY"
+    },
+    {
+      "@type": "ResearchOrganization",
+      "name": "Atmospheric Sciences Research Center"
+    }
+  ],
+  "alumniOf": {
+    "@type": "EducationalOrganization",
+    "name": "University of Chinese Academy of Sciences"
+  },
+  "sameAs": [
+    "https://orcid.org/0009-0009-0552-1431",
+    "https://scholar.google.com/citations?user=q1QxULAAAAAJ&hl=en",
+    "https://github.com/Emeric53"
+  ]
+}
+</script>
+{% endif %}
+</head>
+<body>
+{% set home_url = ('' | url) if page else base_url %}
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="page">
+  <header class="spine">
+    {% if page and page.is_homepage %}
+    <h1>{{ config.site_name | e }}</h1>
+    {% else %}
+    <a class="spine-name" href="{{ home_url }}">{{ config.site_name | e }}</a>
+    {% endif %}
+  </header>
+  <div class="body">
+    <nav class="sections" aria-label="Main navigation">
+      {% for item in nav %}
+      <a href="{{ (item.url | url) if (page or item.url) else base_url }}"{% if item.active %} aria-current="page"{% endif %}>{{ item.title | e }}</a>
+      {% endfor %}
+    </nav>
+    <main id="main" tabindex="-1">
+      {% block content %}{% if page %}{{ page.content }}{% endif %}{% endblock %}
+    </main>
+    <footer class="site-footer">
+      <div class="footer-contact">
+        <a href="mailto:mliang3@albany.edu">mliang3@albany.edu</a>
+      </div>
+      <div class="footer-links">
+        {% for l in config.extra.links %}
+        <a href="{{ l.url | e }}">{{ l.label | e }}</a>
+        {% endfor %}
+      </div>
+    </footer>
+  </div>
+</div>
+{% block scripts %}{% endblock %}
+</body>
+</html>
